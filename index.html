@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Merci Ma Chère Cousine</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@300;400&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: #faf7f5;
+            color: #4a4a4a;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        header {
+            text-align: center;
+            padding: 60px 20px;
+            background: linear-gradient(135deg, #f9f5f0 0%, #f1e8e0 100%);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        header::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 5px;
+            background: linear-gradient(90deg, #d4af37, #f1e8e0, #d4af37);
+        }
+        
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3.5rem;
+            color: #5e4b3c;
+            margin-bottom: 20px;
+            position: relative;
+            display: inline-block;
+        }
+        
+        h1::after {
+            content: "";
+            position: absolute;
+            bottom: -10px;
+            left: 25%;
+            width: 50%;
+            height: 2px;
+            background-color: #d4af37;
+        }
+        
+        .subtitle {
+            font-size: 1.2rem;
+            font-weight: 300;
+            color: #7d6e5d;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        .photo-section {
+            padding: 80px 20px;
+            text-align: center;
+            background-color: #fff;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            margin: 40px 0;
+            border-radius: 10px;
+        }
+        
+        .photo-frame {
+            width: 320px;
+            height: 420px;
+            margin: 0 auto 40px;
+            padding: 15px;
+            background: linear-gradient(135deg, #f9f5f0 0%, #f1e8e0 100%);
+            border-radius: 5px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+        }
+        
+        .photo-frame::before {
+            content: "";
+            position: absolute;
+            top: 5px;
+            left: 5px;
+            right: 5px;
+            bottom: 5px;
+            border: 1px solid rgba(212, 175, 55, 0.3);
+            border-radius: 3px;
+            pointer-events: none;
+        }
+        
+        .photo-placeholder {
+            width: 100%;
+            height: 100%;
+            background-color: #f1e8e0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            color: #a89a8a;
+            font-size: 0.9rem;
+        }
+        
+        .photo-placeholder i {
+            font-size: 3rem;
+            margin-bottom: 15px;
+            color: #d4af37;
+        }
+        
+        .photo-caption {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            color: #5e4b3c;
+            margin-top: 25px;
+            font-style: italic;
+        }
+        
+        .message-section {
+            padding: 60px 20px;
+            background-color: #f9f5f0;
+            border-radius: 10px;
+            margin: 40px 0;
+        }
+        
+        .message-content {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+            font-size: 1.1rem;
+            line-height: 1.8;
+        }
+        
+        .message-content p {
+            margin-bottom: 25px;
+        }
+        
+        .signature {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            color: #5e4b3c;
+            text-align: right;
+            margin-top: 40px;
+        }
+        
+        .decoration {
+            text-align: center;
+            margin: 30px 0;
+            color: #d4af37;
+            font-size: 1.5rem;
+            letter-spacing: 10px;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 30px 20px;
+            background-color: #5e4b3c;
+            color: #f1e8e0;
+            margin-top: 60px;
+        }
+        
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2.5rem;
+            }
+            
+            .photo-frame {
+                width: 280px;
+                height: 370px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Merci Ma Chère Cousine</h1>
+            <p class="subtitle">Quelques mots pour te dire à quel point tu es précieuse à mes yeux</p>
+        </div>
+    </header>
+    
+    <div class="container">
+        <section class="photo-section">
+            <div class="photo-frame">
+                <div class="photo-placeholder">
+                    <i>📸</i>
+                    <p><img src="WhatsApp Image 2025-09-09 à 02.05.58_ff0525e7.jpg" alt="photo" style="width:100%; height:100%; object-fit:cover;"></p>
+                </div>
+            </div>
+            <p class="photo-caption">La plus merveilleuse des cousines</p>
+        </section>
+        
+        <div class="decoration">✦ ✦ ✦</div>
+        
+        <section class="message-section">
+            <div class="message-content">
+                <p>Ma chère cousine,</p>
+                <p>Vicentia,  
+Je me permets de te tutoyer. Ce mois passé avec toi a été court, mais sincèrement, il m’a marqué. Au départ, je ne te connaissais pas vraiment, mais en l’espace de quelques semaines, j’ai appris à découvrir une personne drôle, attachante, et pleine de vie.  
+
+J’ai particulièrement apprécié nos moments de rire, nos blagues, nos petites folies (les attassa et autres) — c’était simple, mais tellement vrai.  
+
+Je me suis longtemps demandé quoi t’offrir… puis je me suis dit : "Tu es étudiant en réseau, fais-lui un petit site !"  
+Alors voilà le résultat, un modeste cadeau, mais fait avec le cœur.  
+
+J’ai vraiment apprécié cette expérience, et j’ai déjà hâte qu’on se retrouve pour écrire une nouvelle page, pleine de rires et de souvenirs. 🫂😇
+</p>
+                <p class="signature">Avec tout mon amour  <br> Déo-Gratias AKOTCHAYE</p>
+            </div>
+        </section>
+    </div>
+    
+    <footer>
+        <div class="container">
+            <p>Créé avec tout mon amour pour toi</p>
+        </div>
+    </footer>
+</body>
+</html>
